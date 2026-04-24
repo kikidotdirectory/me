@@ -5,5 +5,11 @@ const site = lume({
 	dest: "./dist",
 });
 
+site.add([".css"])
+
+site
+	.filter("inlinecss", (css) => {
+		return `<style>\n${css}</style>`;
+	});
 
 export default site;

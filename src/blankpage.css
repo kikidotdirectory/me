@@ -1,0 +1,9 @@
+nav {
+	width: 100%;
+	display: flex;
+	gap: 2rem;
+}
+a::before {
+	content: "—";
+  text-decoration: none;
+}
