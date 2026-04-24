@@ -1,7 +1,13 @@
 {
   "imports": {
+    "@std/fs": "jsr:@std/fs@^1.0.23",
+    "@std/path": "jsr:@std/path@^1.1.4",
+    "autoprefixer": "npm:autoprefixer@^10.5.0",
     "lume/": "https://cdn.jsdelivr.net/gh/lumeland/lume@3.2.2/",
-    "lume/jsx-runtime": "https://cdn.jsdelivr.net/gh/oscarotero/ssx@0.1.14/jsx-runtime.ts"
+    "lume/jsx-runtime": "https://cdn.jsdelivr.net/gh/oscarotero/ssx@0.1.14/jsx-runtime.ts",
+    "postcss": "npm:postcss@^8.5.10",
+    "postcss-import": "npm:postcss-import@^16.1.1",
+    "postcss-import-ext-glob": "npm:postcss-import-ext-glob@^2.1.1"
   },
   "permissions": {
     "lume": {
@@ -65,7 +71,8 @@
     ],
     "rules": {
       "exclude": [
-        "no-import-prefix"
+        "no-import-prefix",
+        "no-unversioned-import"
       ]
     }
   },
