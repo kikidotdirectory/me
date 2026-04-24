@@ -1,4 +1,7 @@
-dist/
 _cache
 .env
 .DS_Store
+
+# ignore generated files
+styles.css
+dist/
