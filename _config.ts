@@ -8,7 +8,13 @@ const site = lume({
 });
 
 site.addEventListener("beforeBuild", async () => {
-	await buildCss('src/css/global.css', 'src/styles.css');
+	await buildCss("src/css/global.css", "src/styles.css");
+});
+
+site.addEventListener("beforeUpdate", async (event) => {
+	if ([...event.files].some((f) => f.startsWith("/css/"))) {
+		await buildCss("src/css/global.css", "src/styles.css");
+	}
 });
 
 site.add("styles.css");
