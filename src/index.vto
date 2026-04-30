@@ -1,16 +1,28 @@
 {{ layout "layouts/base.vto" }}
-	<main>
-		<label class="is">
-			kiki
-			<select name="verb" id="verb-select">
-				<option value="is" selected>is</option>
-				<option value="is-currently">is currently</option>
-				<option value="works-on">works on</option>
-				<option value="writes-about">writes about</option>
-			</select>
-		</label>
-		a human who designs, develops, and dreams for a more intimate internet.
-	</main>
+	<div class="wrapper">
+		<p>kiki</p>
+		<div class="menu-wrapper">
+			<label class="button-toggle-menu" for="toggle-menu">
+				is
+			</label>
+			<input class="toggle-menu" id="toggle-menu" type="checkbox" />
+			<nav>
+				<ul>
+					<li>menu item 1</li>
+					<li>menu item 2</li>
+					<li>menu item 3</li>
+					<li>menu item 4</li>
+					<li>menu item 5</li>
+				</ul>
+			</nav>
+			<label class="overlay" for="toggle-menu"></label>
+		</div>
+		<main>
+			<div class="wrapper">
+				a human who designs, develops, and dreams for a more intimate internet.
+			</div>
+		</main>
+	</div>
 	<aside class="elsewhere">
 		<em>contact</em>
 		<ul>
@@ -19,6 +31,7 @@
 		<em>elsewhere</em>
 		<ul>
 			<li>are.na</li>
+			<li>github</li>
 		</ul>
 	</aside>
 {{ /layout }}
