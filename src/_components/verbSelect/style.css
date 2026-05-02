@@ -2,11 +2,26 @@
 	margin: 0 0.6ch;
 }
 .verb-select {
-	outline: solid 1px #dadada;
+	position: relative;
+	outline: solid 1px #dadada; /* TODO replace hard-coded color */
 	border-radius: 0.5lh;
-	padding: 0 6px 0 4px;
+}
+/* Hide default arrow */
+.verb-select summary {
+	padding: 0 6px 0 16px;
+	list-style: none;
 }
 .verb-select-list {
+	padding: 0.25rem 6px 0.25rem 14px;
 	list-style: none;
 	text-wrap: nowrap;
+}
+.dinker {
+	font-size: 0.55rem;
+	position: absolute;
+	left: 0.275rem;
+	top: 0.25rem;
+}
+details[open] .dinker {
+	transform: rotate(90deg);
 }

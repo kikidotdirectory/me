@@ -6,7 +6,7 @@ export class Accordion {
 		this.content = el.querySelector(".content");
 
 		// Store initial width for keyframing
-		this.initWidth = el.offsetWidth;
+		this.initWidth = el.querySelector("summary").offsetWidth;
 
 		// Store the animation object (so we can cancel it, if needed)
 		this.animation = null;
