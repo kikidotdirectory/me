@@ -2,51 +2,6 @@
 	position: relative;
 	display: flex;
 }
-.menu-wrapper {
-	position: relative;
-	margin: 0 0.6ch;
-}
-.button-toggle-menu {
-	cursor: pointer;
-}
-
-.overlay {
-	position: fixed;
-	top: 0;
-	right: 0;
-	bottom: 0;
-	left: 0;
-
-	opacity: 0;
-	pointer-events: none;
-}
-
-.toggle-menu {
-	appearance: none;
-}
-
-.toggle-menu:checked ~ nav {
-	display: block;
-}
-
-.toggle-menu:checked ~ .overlay {
-	pointer-events: initial;
-	opacity: 1;
-}
-
 nav {
-	position: absolute;
-	top: 0;
-	left: 0;
-
-	display: none;
-	z-index: 1;
-}
-
-nav ul {
-	list-style: none;
-	margin: 0;
-}
-nav li {
-	text-wrap: nowrap;
+	display: flex;
 }

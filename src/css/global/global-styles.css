@@ -10,23 +10,6 @@ main {
 	max-width: 60ch;
 	display: flex;
 }
-.is {
-	flex-shrink: 0;
-	margin-right: 0.6ch;
-}
-select {
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 0.9rem;
-	appearance: none;
-	width: min-content;
-}
-select:focus-visible {
-	outline: none;
-	box-shadow: 0 0 0 2px currentColor;
-}
-.none {
-	appearance: none;
-}
 .elsewhere {
 	& ul {
 		margin-bottom: 0.6lh;

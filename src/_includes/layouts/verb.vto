@@ -1,0 +1,29 @@
+---
+head: <script type="module" src="/js/main.js"></script>
+---
+{{ layout "layouts/base.vto" }}
+	<div class="wrapper">
+		<nav>
+			<p>
+				kiki
+			</p>
+			{{ comp.verbSelect() }}
+		</nav>
+		<main>
+			<div class="wrapper">
+				{{ content }}
+			</div>
+		</main>
+	</div>
+	<aside class="elsewhere">
+		<em>contact</em>
+		<ul>
+			<li>inbox@kiki.directory</li>
+		</ul>
+		<em>elsewhere</em>
+		<ul>
+			<li>are.na</li>
+			<li>github</li>
+		</ul>
+	</aside>
+{{ /layout }}
