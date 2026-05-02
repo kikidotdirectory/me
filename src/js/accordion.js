@@ -5,9 +5,8 @@ export class Accordion {
 		this.summary = el.querySelector("summary");
 		this.content = el.querySelector(".content");
 
-		// Store initial width for animation, including a hack for margins.
-		this.initWidth = el.offsetWidth + parseFloat(getComputedStyle(el).marginLeft)
-			+ parseFloat(getComputedStyle(el).marginRight);
+		// Store initial width for keyframing
+		this.initWidth = el.offsetWidth;
 
 		// Store the animation object (so we can cancel it, if needed)
 		this.animation = null;

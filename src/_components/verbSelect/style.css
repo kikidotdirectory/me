@@ -1,7 +1,9 @@
+.verb-select-wrapper {
+	margin: 0 0.6ch;
+}
 .verb-select {
 	outline: solid 1px #dadada;
 	border-radius: 0.5lh;
-	margin: 0 0.6ch;
 	padding: 0 6px 0 4px;
 }
 .verb-select-list {
