@@ -1,0 +1,14 @@
+nav {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.contact {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	& ul {
+		margin-bottom: 0.6lh;
+		list-style-type: none;
+	}
+}

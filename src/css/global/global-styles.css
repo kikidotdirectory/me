@@ -8,9 +8,7 @@ main {
 	max-width: 60ch;
 	display: flex;
 }
-.elsewhere {
-	& ul {
-		margin-bottom: 0.6lh;
-		list-style-type: none;
-	}
+.wrapper {
+	position: relative;
+	display: flex;
 }
