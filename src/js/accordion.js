@@ -4,12 +4,14 @@ export class Accordion {
 		this.el = el;
 		this.summary = el.querySelector("summary");
 		this.content = el.querySelector(".content");
+		this.dinker = el.querySelector(".dinker");
 
 		// Store initial width for keyframing
 		this.initWidth = el.querySelector("summary").offsetWidth;
 
 		// Store the animation object (so we can cancel it, if needed)
 		this.animation = null;
+		this.dinkerAnimation = null;
 
 		//  Store information about the animation state
 		this.isClosing = false;
@@ -50,12 +52,20 @@ export class Accordion {
 			easing: "ease-out",
 		});
 
+		this.dinkerAnimation = this.dinker.animate([
+			{ transform: "rotate(90deg)" },
+			{ transform: "rotate(0)" },
+		], {
+			duration: 200,
+			easing: "ease-out",
+		});
 		this.animation.onfinish = () => this.onAnimationFinish(false);
 		this.animation.oncancel = () => this.isClosing = false;
 	}
 
 	open() {
 		this.el.style.height = `${this.el.offsetHeight}px`;
+		this.el.style.width = `${this.el.offsetWidth}`;
 		// since we're preventing default behavior, we need to set [open] manually
 		this.el.open = true;
 		window.requestAnimationFrame(() => this.expand());
@@ -79,6 +89,13 @@ export class Accordion {
 			duration: 200,
 			easing: "ease-out",
 		});
+		this.dinkerAnimation = this.dinker.animate([
+			{ transform: "rotate(0)" },
+			{ transform: "rotate(90deg)" },
+		], {
+			duration: 200,
+			easing: "ease-out",
+		});
 
 		this.animation.onfinish = () => this.onAnimationFinish(true);
 		this.animation.oncancel = () => this.isExpanding = false;
@@ -92,6 +109,8 @@ export class Accordion {
 		this.isClosing = false;
 		this.isExpanding = false;
 		// remove overflow hidden & fixed height
-		this.el.style.height = this.el.style.overflow = "";
+		this.el.style.height = "";
+		this.el.style.width = "";
+		this.el.style.overflow = "";
 	}
 }
