@@ -1,5 +1,7 @@
 .verb-select-wrapper {
-	margin: 0 0.6ch;
+	display: flex;
+	gap: 0.6ch;
+	margin-right: 0.6ch;
 }
 .verb-select {
 	outline: solid 1px #dadada; /* TODO replace hard-coded color */
