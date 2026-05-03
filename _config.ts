@@ -19,6 +19,7 @@ site.addEventListener("beforeUpdate", async (event) => {
 
 site.add("style.css");
 site.add("js/");
+site.add("assets/");
 
 site
 	.filter("inlinecss", (css) => {
