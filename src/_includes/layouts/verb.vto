@@ -4,7 +4,6 @@ head: <script type="module" src="/js/main.js"></script>
 {{ layout "layouts/base.vto" }}
 	<div class="wrapper">
 		<nav>
-			{{ comp.verbSelect() }}
 			<div class="contact">
 				<em>contact</em>
 				<ul>
@@ -16,6 +15,7 @@ head: <script type="module" src="/js/main.js"></script>
 					<li>github</li>
 				</ul>
 			</div>
+			{{ comp.verbSelect() }}
 		</nav>
 		<main>
 			<div class="wrapper">
