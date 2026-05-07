@@ -15,12 +15,10 @@ head: <script type="module" src="/js/main.js"></script>
 					<li>github</li>
 				</ul>
 			</div>
-			{{ comp.verbSelect() }}
+			{{ comp.verbSelect({ verb: verb }) }}
 		</nav>
 		<main>
-			<div class="wrapper">
-				{{ content }}
-			</div>
+			{{ content }}
 		</main>
 	</div>
 {{ /layout }}

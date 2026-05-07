@@ -6,9 +6,13 @@ body {
 }
 main {
 	max-width: 60ch;
-	display: flex;
+	display: grid;
+	grid-template-rows: subgrid;
+	grid-template-columns: subgrid;
 }
 .wrapper {
+	width: 100%;
 	position: relative;
-	display: flex;
+	display: grid;
+	grid-template-columns: min-content 1fr;
 }
