@@ -4,15 +4,28 @@ body {
 	padding: 30px;
 	position: relative;
 }
-main {
-	max-width: 60ch;
-	display: grid;
-	grid-template-rows: subgrid;
-	grid-template-columns: subgrid;
-}
 .wrapper {
 	width: 100%;
 	position: relative;
 	display: grid;
 	grid-template-columns: min-content 1fr;
+	grid-template-rows: auto 1fr;
+}
+nav {
+	grid-row: 1;
+	grid-column: 1;
+}
+main {
+	grid-row: 1 / -1;
+	grid-column: 1 / -1;
+
+	display: grid;
+	grid-template-rows: subgrid;
+	grid-template-columns: subgrid;
+	grid-template-areas:
+		". desc"
+		"c c";
+}
+.description-wrapper {
+	grid-column: 2 / 3;
 }
