@@ -1,0 +1,46 @@
+.project {
+	position: relative;
+	display: grid;
+}
+.project.internal {
+	grid-column: 2/3;
+}
+.project.external {
+	grid-column: 1/3;
+}
+.project_spine {
+	display: block;
+	width: 0.65ch;
+	height: 100%;
+	border-top: 1px solid #bababa;
+	border-bottom: 1px solid #bababa;
+	border-left: 1px solid #bababa;
+}
+.project_body {
+	container-type: inline-size;
+	container-name: thechair;
+}
+.internal .project_spine {
+	position: absolute;
+	left: calc(2 * -0.75ch);
+}
+.project_info {
+	grid-row: 1 / 2;
+	display: flex;
+	justify-content: space-between;
+}
+.project_img-wrapper {
+	grid-row: 2/3;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	& img {
+		min-width: var(--img-min-width, none);
+		max-width: var(--img-max-width, none);
+	}
+}
+@container thechair (width > 2px) {
+	[data-project="the-chair"] .project_info {
+		background-color: red;
+	}
+}
