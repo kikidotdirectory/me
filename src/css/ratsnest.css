@@ -1,0 +1,7 @@
+.legend {
+	list-style-type: none;
+	position: fixed;
+	left: 20px;
+	bottom: 50%;
+	top: 45%;
+}
