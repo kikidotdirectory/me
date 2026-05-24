@@ -7,7 +7,11 @@
 	padding: clamp(1.5rem, 5vw, 5rem);
 }
 
-figure, .sketch-container {
+.semiflorals__wrapper {
+	display: grid;
+	gap: 8px;
+	grid-template-rows: 1fr 1fr min-content;
+
 	inline-size: 100%;
 	block-size: 100%;
 }
