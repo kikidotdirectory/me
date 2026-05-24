@@ -1,0 +1,26 @@
+/* Generative sketch (p5.js) embedded in a scroll-snap section.
+   The canvas is sized to #sketch-container, so padding on the section sets
+   the breathing room around the artwork while the section stays full-viewport.
+   sketch.js handles redrawing on resize, so the container just needs to track
+   its grid cell. */
+.snap-section--sketch {
+	padding: clamp(1.5rem, 5vw, 5rem);
+}
+
+figure, .sketch-container {
+	inline-size: 100%;
+	block-size: 100%;
+}
+
+/* Shown until p5 appends its <canvas>. Covers both a disabled-JS visitor and
+   a failed/blocked script load, since neither ever creates the canvas. */
+.sketch-fallback {
+	display: grid;
+	place-items: center;
+	block-size: 100%;
+	text-align: center;
+}
+
+.sketch-container:has(canvas) .sketch-fallback {
+	display: none;
+}
