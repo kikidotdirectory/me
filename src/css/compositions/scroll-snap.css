@@ -1,0 +1,32 @@
+/* Full-viewport scroll-snapping sections.
+   Flip to horizontal: set scroll-snap-type to `x mandatory`
+   and lay the sections out in a row (e.g. display: flex on the container). */
+.snap-container {
+	block-size: 100dvh;
+	inline-size: 100dvw;
+	overflow-y: scroll;
+	scroll-snap-type: y mandatory;
+	overscroll-behavior-y: contain;
+}
+
+.snap-section {
+	block-size: 100dvh;
+	inline-size: 100dvw;
+	scroll-snap-align: start;
+	scroll-snap-stop: always;
+
+	display: grid;
+	grid-template-rows: repeat(3, 1fr);
+	place-items: center;
+}
+
+/* Assign a child to one of the three rows… */
+.snap-section > .row-1 { grid-row-start: 1; }
+.snap-section > .row-2 { grid-row-start: 2; }
+.snap-section > .row-3 { grid-row-start: 3; }
+
+/* …and optionally let it span into the rows below it.
+   e.g. `class="row-1 span-2"` fills the top two thirds,
+        `class="row-1 span-3"` fills the whole section. */
+.snap-section > .span-2 { grid-row-end: span 2; }
+.snap-section > .span-3 { grid-row-end: span 3; }
